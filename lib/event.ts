@@ -1,7 +1,7 @@
 // Everything about the webinar lives here. Edit this file, then redeploy.
 export const event = {
   title: "Getting Ahead with AI in 2027",
-  organizer: "NACOS ABUAD",
+  organizer: "NACOS ABUAD × NACOS BELLS",
   summary: "A practical session on what AI will change for students and professionals, and how to prepare.",
   date: "Thursday, 7 January 2027 (tentative)",
   time: "4:00 PM",
